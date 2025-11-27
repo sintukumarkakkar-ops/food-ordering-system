@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Foodie Express</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff6347;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .contact-container {
+      max-width: 1100px;
+      margin: 50px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      padding: 0 20px;
+    }
+
+    .contact-info {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-info h2 {
+      color: #ff6347;
+      margin-bottom: 20px;
+    }
+
+    .contact-info p {
+      line-height: 1.8;
+      font-size: 15px;
+      color: #555;
+    }
+
+    .contact-info p span {
+      display: block;
+      color: #ff6347;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+
+    .contact-form {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .contact-form h2 {
+      color: #ff6347;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .contact-form label {
+      font-weight: 500;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      background-color: #ff6347;
+      color: white;
+      border: none;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background-color: #ff4500;
+    }
+
+    .map-section {
+      margin: 50px auto;
+      text-align: center;
+    }
+
+    .map-section iframe {
+      width: 90%;
+      height: 300px;
+      border-radius: 15px;
+      border: none;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-home {
+      display: inline-block;
+      margin-top: 30px;
+      background-color: #ff6347;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-home:hover {
+      background-color: #ff4500;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>Contact Us | Foodie🍔</header>
+
+  <section class="contact-container">
+    <div class="contact-info">
+      <h2>Get in Touch 📞</h2>
+      <p>
+        We’d love to hear from you! Whether you have a question about your
+        order, menu, or anything else, our team is ready to help.
+      </p>
+      <p><span>📍 Address:</span> Danapur, Patna, Bihar, India</p>
+      <p><span>📞 Phone:</span> +91 98765 43210</p>
+      <p><span>📧 Email:</span>miniproject@gmail.com</p>
+      <p><span>🕒 Working Hours:</span> 9 AM – 11 PM (Mon–Sun)</p>
+    </div>
+
+    <div class="contact-form">
+      <h2>Send a Message 💬</h2>
+      <form id="contactForm">
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+
+        <label>Your Message</label>
+        <textarea id="message" rows="4" placeholder="Type your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="map-section">
+    <h2 style="color:#ff6347;">Find Us on Map 📍</h2>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28774.123239773154!2d85.0994!3d25.5941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed58f0d7b3b8b5%3A0x25e6e9b6e9872a26!2sPatna%2C%20Bihar!5e0!3m2!1sen!2sin!4v1693655441829!5m2!1sen!2sin"
+      allowfullscreen=""
+      loading="lazy"
+    ></iframe>
+    <br />
+    <a href="home.html" class="btn-home">← Back to Home</a>
+  </section>
+
+  <footer>© 2025 Foodie🍔| All Rights Reserved</footer>
+
+  <script>
+    // Handle form submission
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (name && email && message) {
+        alert(`Thank you, ${name}! 🎉 Your message has been sent successfully.`);
+        this.reset();
+      } else {
+        alert("⚠️ Please fill in all fields before submitting.");
+      }
+    });
+  </script>
+</body>
+</html>

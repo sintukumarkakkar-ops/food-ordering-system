@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Foodie Express</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff6347;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .about-section {
+      max-width: 1000px;
+      margin: 50px auto;
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .about-section h2 {
+      color: #ff6347;
+      margin-bottom: 15px;
+    }
+
+    .about-section p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .team-section {
+      background-color: #fff;
+      padding: 40px 20px;
+      margin: 40px auto;
+      text-align: center;
+    }
+
+    .team-section h2 {
+      color: #ff6347;
+      margin-bottom: 25px;
+    }
+
+    .team-members {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .member {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .member:hover {
+      transform: scale(1.05);
+    }
+
+    .member img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .member h3 {
+      color: #333;
+      margin-top: 10px;
+    }
+
+    .member p {
+      color: #777;
+      font-size: 14px;
+    }
+
+    .mission-section {
+      background-color: #ff6347;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 40px;
+    }
+
+    .mission-section h2 {
+      margin-bottom: 15px;
+    }
+
+    .mission-section p {
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.8;
+    }
+
+    .btn-home {
+      display: inline-block;
+      margin-top: 30px;
+      background-color: white;
+      color: #ff6347;
+      padding: 10px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-home:hover {
+      background-color: #ffe1d6;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>About Us | Foodie 🍔</header>
+
+  <section class="about-section">
+    <h2>Welcome to Foodie</h2>
+    <p>
+      At <strong>Foodie </strong>, we believe good food brings happiness.
+      We are an online food delivery platform that connects hungry customers to
+      their favorite restaurants and delivers hot, tasty meals right to their
+      doorstep.
+    </p>
+    <p>
+      Founded in 2025, Foodie started as a small student project and has
+      grown into a trusted food delivery partner serving thousands of happy
+      customers every day. Our mission is simple — <em>to make ordering food
+      online faster, easier, and more fun!</em>
+    </p>
+  </section>
+
+  <section class="team-section">
+    <h2>Meet Our Team 👨‍🍳</h2>
+    <div class="team-members">
+      <div class="member">
+        <img src="c:\Users\BcAp\Documents\sintu1.jpg" alt="Team Member" />
+        <h3> Mr Sintu Kr Sharma</h3>
+        <p>Team leader</p>
+      </div>
+
+      <div class="member">
+        <img src="c:\Users\BcAp\Pictures\Screenshots\Screenshot 2025-11-02 181927.png" alt="Team Member" />
+        <h3>Md Danish</h3>
+        <p>Team Member</p>
+      </div>
+
+      <div class="member">
+        <img src="c:\Users\BcAp\Desktop\DSC_0011_11zon.jpg" alt="Team Member" />
+        <h3>Sidhrat Roy</h3>
+        <p>Team Member</p>
+      </div>
+
+      <div class="member">
+        <img src="c:\Users\BcAp\Desktop\IMG_20250817_201050.jpg" alt="Team Member" />
+        <h3>Raushan kumar</h3>
+        <p>Team Member</p>
+      </div>
+      
+      <div class="member">
+        <img src="c:\Users\BcAp\Desktop\IMG_8741.JPG" alt="Team Member" />
+        <h3>Aryan kumar</h3>
+        <p>Team Member</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission-section">
+    <h2>Our Mission 🚀</h2>
+    <p>
+      To make every meal a delightful experience!  
+      We aim to serve top-quality food from the best local restaurants — with
+      speed, safety, and a smile.  
+      Whether you’re craving pizza, pasta, or traditional Indian flavors,
+      Foodie Express is your one-stop destination for deliciousness.
+    </p>
+    <a href="home.html" class="btn-home">← Back to Home</a>
+  </section>
+
+  <footer>
+    © 2025 Foodie | Designed with ❤️ by Sintu Kumar Sharma,Md danish,sidhrat Roy,Raushan kumar,Aryan Kumar
+  </footer>
+
+  <script>
+    // Optional small animation on scroll
+    window.addEventListener("scroll", () => {
+      document.querySelectorAll(".member").forEach((card) => {
+        const rect = card.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 50) {
+          card.style.opacity = 1;
+          card.style.transform = "translateY(0)";
+        }
+      });
+    });
+  </script>
+</body>
+</html>

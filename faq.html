@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ - Online Food Ordering System</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+  }
+
+  .faq-container {
+    background: #fff;
+    max-width: 700px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  }
+
+  h1 {
+    text-align: center;
+    color: #ff5722;
+    margin-bottom: 25px;
+  }
+
+  .faq-item {
+    margin-bottom: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .faq-question {
+    background: #fff6f4;
+    color: #ff5722;
+    padding: 14px 16px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+  }
+
+  .faq-question:hover {
+    background: #ffede8;
+  }
+
+  .faq-answer {
+    display: none;
+    background: #fff;
+    padding: 14px 16px;
+    color: #333;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .faq-question.active + .faq-answer {
+    display: block;
+  }
+
+  .icon {
+    font-size: 20px;
+    transition: transform 0.3s;
+  }
+
+  .faq-question.active .icon {
+    transform: rotate(45deg);
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #666;
+  }
+
+  @media (max-width: 600px) {
+    .faq-container {
+      padding: 20px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <div class="faq-container">
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        How do I place an order?
+        <span class="icon">+</span>
+      </div>
+      <div class="faq-answer">
+        To place an order, simply browse the menu, add items to your cart, and proceed to checkout. You can pay online or choose cash on delivery.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        Can I track my order?
+        <span class="icon">+</span>
+      </div>
+      <div class="faq-answer">
+        Yes, once your order is placed, you can track it in real time through the “My Orders” section in your account.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        What payment methods are accepted?
+        <span class="icon">+</span>
+      </div>
+      <div class="faq-answer">
+        We accept credit/debit cards, UPI, Paytm, Google Pay, and cash on delivery.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        Can I cancel my order?
+        <span class="icon">+</span>
+      </div>
+      <div class="faq-answer">
+        You can cancel your order within 5 minutes of placing it by visiting the “My Orders” page. After that, cancellation may not be possible if the restaurant has started preparing your food.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        What if I receive the wrong order?
+        <span class="icon">+</span>
+      </div>
+      <div class="faq-answer">
+        If you receive an incorrect or missing item, please contact our customer support through the “Help” section. We’ll resolve it immediately.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-question">
+        How can I contact customer support?
+        <span class="icon">+</span>
+      </div>
+      <div class="faq-answer">
+        You can contact us through the “Contact Us” page or by emailing support@foodie.com. Our support team is available 24/7.
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>© 2025 Foodie Online Ordering System | All Rights Reserved</p>
+    </div>
+  </div>
+
+<script>
+  const questions = document.querySelectorAll(".faq-question");
+
+  questions.forEach(q => {
+    q.addEventListener("click", () => {
+      q.classList.toggle("active");
+
+      // Close others when one is opened
+      questions.forEach(other => {
+        if (other !== q) other.classList.remove("active");
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

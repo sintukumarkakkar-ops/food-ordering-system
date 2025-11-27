@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy - Online Food Ordering System</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+  }
+
+  .policy-container {
+    background: #fff;
+    width: 100%;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    padding: 30px;
+    line-height: 1.7;
+  }
+
+  h1 {
+    text-align: center;
+    color: #ff5722;
+    margin-bottom: 25px;
+  }
+
+  .section {
+    margin-bottom: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .section-header {
+    background: #fff6f4;
+    color: #ff5722;
+    padding: 14px 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+  }
+
+  .section-header:hover {
+    background: #ffede8;
+  }
+
+  .section-content {
+    display: none;
+    background: #fff;
+    padding: 14px 16px;
+    color: #444;
+  }
+
+  .section-header.active + .section-content {
+    display: block;
+  }
+
+  .icon {
+    font-size: 20px;
+    transition: transform 0.3s;
+  }
+
+  .section-header.active .icon {
+    transform: rotate(45deg);
+  }
+
+  .footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #666;
+  }
+
+  @media (max-width: 600px) {
+    .policy-container {
+      padding: 20px;
+    }
+    h1 {
+      font-size: 22px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <div class="policy-container">
+    <h1>Privacy Policy</h1>
+
+    <div class="section">
+      <div class="section-header">1. Information We Collect <span class="icon">+</span></div>
+      <div class="section-content">
+        We collect personal information such as your name, email address, phone number, and delivery address when you register or place an order on our platform. We may also collect payment information, browser type, and location for service improvement.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">2. How We Use Your Information <span class="icon">+</span></div>
+      <div class="section-content">
+        Your information helps us process orders, deliver food, send order confirmations, and improve our services. We also use it to communicate offers and updates that may interest you.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">3. Sharing of Information <span class="icon">+</span></div>
+      <div class="section-content">
+        We do not sell your information. However, we may share data with trusted partners such as delivery agents, restaurants, and payment gateways solely to fulfill your order.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">4. Data Security <span class="icon">+</span></div>
+      <div class="section-content">
+        We implement advanced security measures to protect your personal data from unauthorized access or disclosure. Sensitive data such as payment details are encrypted during transmission.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">5. Cookies and Tracking <span class="icon">+</span></div>
+      <div class="section-content">
+        Our website uses cookies to enhance user experience, remember login details, and track website performance. You can disable cookies in your browser settings.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">6. Your Rights <span class="icon">+</span></div>
+      <div class="section-content">
+        You can request access, correction, or deletion of your personal information at any time by contacting our support team.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">7. Updates to This Policy <span class="icon">+</span></div>
+      <div class="section-content">
+        We may update our privacy policy from time to time. Any changes will be reflected on this page with an updated effective date.
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-header">8. Contact Us <span class="icon">+</span></div>
+      <div class="section-content">
+        For any questions regarding this policy, please contact us at <b>support@foodie.com</b> or use the “Contact Us” page on our website.
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>© 2025 Foodie Online Ordering System | All Rights Reserved</p>
+    </div>
+  </div>
+
+<script>
+  const sections = document.querySelectorAll(".section-header");
+
+  sections.forEach(sec => {
+    sec.addEventListener("click", () => {
+      sec.classList.toggle("active");
+      sections.forEach(other => {
+        if (other !== sec) other.classList.remove("active");
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
