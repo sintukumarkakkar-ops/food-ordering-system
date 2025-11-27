@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup | Foodie Express</title>
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1470&q=80') center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: #fff;
+      padding: 35px 40px;
+      border-radius: 12px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+      width: 360px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #ff6347;
+      margin-bottom: 20px;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    label {
+      font-weight: 500;
+      font-size: 14px;
+      color: #333;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      margin-top: 5px;
+      font-size: 14px;
+    }
+
+    button {
+      background: #ff6347;
+      color: white;
+      border: none;
+      padding: 10px;
+      width: 100%;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff4500;
+    }
+
+    .msg {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+    .error { color: red; }
+    .success { color: green; }
+
+    p {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    a {
+      color: #ff6347;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🍕 Foodie Signup</h2>
+
+    <?php if (!empty($error)) echo "<p class='msg error'></p>
+    <?php if (!empty($success)) echo "<p class='msg success'></p>
+
+    <form id="signupForm" method="POST">
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" name="name" placeholder="Enter your name" required />
+      </div>
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Enter your email" required />
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" name="password" placeholder="Enter password" required />
+      </div>
+
+      <div class="input-group">
+        <label>Confirm Password</label>
+        <input type="password" name="confirm" placeholder="Confirm password" required />
+      </div>
+
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <p>Already have an account? <a href="login.php">Login</a></p>
+  </div>
+
+  <script>
+    // === Frontend Password Check ===
+    document.getElementById('signupForm').addEventListener('submit', function (e) {
+      const pass = document.querySelector('input[name="password"]').value;
+      const confirm = document.querySelector('input[name="confirm"]').value;
+      if (pass !== confirm) {
+        e.preventDefault();
+        alert("⚠️ Passwords do not match!");
+      }
+    });
+  </script>
+</body>
+</html>

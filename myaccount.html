@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Account - Online Food Ordering System</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background: linear-gradient(to right, #ff7043, #ff5722);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .account-container {
+    background: #fff;
+    width: 400px;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+
+  h1 {
+    text-align: center;
+    color: #ff5722;
+    margin-bottom: 25px;
+  }
+
+  .input-group {
+    margin-bottom: 15px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+    font-weight: 500;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+  }
+
+  input:focus {
+    border-color: #ff5722;
+    box-shadow: 0 0 5px rgba(255, 87, 34, 0.3);
+  }
+
+  .btn {
+    width: 100%;
+    padding: 10px;
+    background: #ff5722;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+  }
+
+  .btn:hover {
+    background: #e64a19;
+  }
+
+  .logout {
+    background: #555;
+  }
+
+  .logout:hover {
+    background: #333;
+  }
+
+  .message {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  .success { color: green; }
+  .error { color: red; }
+
+  .footer {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #666;
+  }
+
+  @media (max-width: 400px) {
+    .account-container {
+      width: 90%;
+      padding: 25px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <div class="account-container">
+    <h1>My Account</h1>
+
+    <div class="input-group">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name">
+    </div>
+
+    <div class="input-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your email">
+    </div>
+
+    <div class="input-group">
+      <label for="phone">Phone</label>
+      <input type="text" id="phone" placeholder="Enter your phone number">
+    </div>
+
+    <div class="input-group">
+      <label for="address">Address</label>
+      <input type="text" id="address" placeholder="Enter your address">
+    </div>
+
+    <button class="btn" id="saveBtn">Save Changes</button>
+    <button class="btn logout" id="logoutBtn">Logout</button>
+    <p class="message" id="msg"></p>
+
+    <div class="footer">
+      <p>© 2025 Foodie Online Ordering System</p>
+    </div>
+  </div>
+
+<script>
+  const nameInput = document.getElementById('name');
+  const emailInput = document.getElementById('email');
+  const phoneInput = document.getElementById('phone');
+  const addressInput = document.getElementById('address');
+  const saveBtn = document.getElementById('saveBtn');
+  const logoutBtn = document.getElementById('logoutBtn');
+  const msg = document.getElementById('msg');
+
+  // Load saved data from localStorage
+  window.addEventListener('DOMContentLoaded', () => {
+    const userData = JSON.parse(localStorage.getItem('foodieUser'));
+    if (userData) {
+      nameInput.value = userData.name || "";
+      emailInput.value = userData.email || "";
+      phoneInput.value = userData.phone || "";
+      addressInput.value = userData.address || "";
+    } else {
+      // Redirect if not logged in
+      alert("Please login first!");
+      window.location.href = "login.html";
+    }
+  });
+
+  // Save Changes
+  saveBtn.addEventListener('click', () => {
+    const name = nameInput.value.trim();
+    const email = emailInput.value.trim();
+    const phone = phoneInput.value.trim();
+    const address = addressInput.value.trim();
+
+    if (!name || !email || !phone || !address) {
+      msg.textContent = "Please fill in all fields.";
+      msg.className = "message error";
+      return;
+    }
+
+    const userData = { name, email, phone, address };
+    localStorage.setItem('foodieUser', JSON.stringify(userData));
+
+    msg.textContent = "Profile updated successfully!";
+    msg.className = "message success";
+  });
+
+  // Logout
+  logoutBtn.addEventListener('click', () => {
+    localStorage.removeItem('foodieUser');
+    msg.textContent = "Logging out...";
+    msg.className = "message success";
+    setTimeout(() => {
+      window.location.href = "login.html";
+    }, 1000);
+  });
+</script>
+
+</body>
+</html>

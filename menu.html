@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Food Ordering - Menu</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background-color: #ff6347;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 28px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      text-decoration: underline;
+    }
+
+    .cart {
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Menu Section */
+    .menu {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .menu h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .menu-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .menu-item {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .menu-item h3 {
+      margin: 10px 0 5px;
+      font-size: 20px;
+    }
+
+    .menu-item p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    .menu-item span {
+      display: block;
+      font-weight: bold;
+      color: #ff6347;
+      margin: 10px 0;
+    }
+
+    .add-to-cart {
+      background-color: #ff6347;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .add-to-cart:hover {
+      background-color: #e5533d;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #333;
+      color: white;
+      padding: 15px 0;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🍕Foodie</h1>
+    <nav>
+      <ul>
+        <li><a href="file:///C:/Users/BcAp/food-ordering-login/home.html">Home</a></li>
+        <li><a href="file:///C:/Users/BcAp/food-ordering-login/menu.html" class="active">Menu</a></li>
+        <li><a href="file:///C:/Users/BcAp/food-ordering-login/about.html">About</a></li>
+        <li><a href="file:///C:/Users/BcAp/food-ordering-login/contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="cart">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="menu" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-container">
+
+      <div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\delicious-cheese-burger-on-transparent-background-png.webp" alt="Burger">
+        <h3>Cheese Burger</h3>
+        <p>Delicious cheesy burger with fresh veggies.</p>
+        <span>₹150</span>
+         <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div>
+
+      <div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\OIP.jpeg" alt="Pizza">
+        <h3>Veg Pizza</h3>
+        <p>Loaded with cheese and fresh toppings.</p>
+        <span>₹250</span>
+         <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div>
+
+      <div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\OIP (3).jpeg" alt="Samosa">
+        <h3>spices Samosa</h3>
+        <p>Creamy Samosa with Italian herbs.</p>
+        <span>₹180</span>
+        <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div>
+
+      <div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\siomay-with-ai-generated-free-png.png" alt="Momo">
+        <h3>Veg Momos</h3>
+        <p>Steamed momos served with spicy chutney.</p>
+        <span>₹99</span>
+         <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div>
+      <div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\OIP (1).jpeg" alt="Maggi">
+        <h3>Maggi</h3>
+        <p>Steamed Maggi served with spicy chutney.</p>
+        <span>₹70</span>
+         <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div>
+<div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTEwL3Jhd3BpeGVsb2ZmaWNlNF9waG90b19vZl9wYWtvcmFzX29uX2FfZGlzaF9pbmRpYW5fZm9vZF9tZW51X2lzb19mYjdkNGFlNi1lNDhiLTRiZjAtOTJmMy0xZmY2ZDBlNWM4MWYucG5n.webp" alt="Pakora">
+        <h3>Pakora</h3>
+        <p>Pakora with spicy chutney.</p>
+        <span>₹50</span>
+         <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div>
+<div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\OIP (2).jpeg" alt="chowmein">
+        <h3>chowmein</h3>
+        <p>Steamed chowmein served with spicy chutney.</p>
+        <span>₹120</span>
+         <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div>
+<div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\siomay-with-ai-generated-free-png.png" alt="Momo">
+        <h3>Veg Momos</h3>
+        <p>Steamed momos served with spicy chutney.</p>
+        <span>₹120</span>
+         <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div>
+<div class="menu-item">
+        <img src="c:\Users\BcAp\Desktop\siomay-with-ai-generated-free-png.png" alt="Momo">
+        <h3>Veg Momos</h3>
+        <p>Steamed momos served with spicy chutney.</p>
+        <span>₹120</span>
+         <a href="file:///C:/Users/BcAp/food-ordering-login/order2.html"><button class="add-to-cart">Add to Cart</button></a>
+      </div
+     </div>
+  </section>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Foodie System - Footer</title>
+  <style>
+    /* ====== General Page Style ====== */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #f8f8f8;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 60px 20px 0;
+      color: #333;
+    }
+
+    /* ====== Footer Styling ====== */
+    footer {
+      background-color: #222;
+      color: white;
+      padding: 50px 20px 20px;
+    }
+
+    .footer-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .footer-box h3,
+    .footer-box h4 {
+      color: #ff6347;
+      margin-bottom: 15px;
+    }
+
+    .footer-box p {
+      font-size: 14px;
+      color: #ccc;
+      line-height: 1.6;
+    }
+
+    .footer-box ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-box ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-box ul li a {
+      text-decoration: none;
+      color: #ccc;
+      transition: 0.3s;
+    }
+
+    .footer-box ul li a:hover {
+      color: #ff6347;
+      margin-left: 4px;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-icons img {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      transition: 0.3s;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.1);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 40px;
+      border-top: 1px solid #444;
+      padding-top: 15px;
+      font-size: 13px;
+      color: #aaa;
+    }
+
+    /* Back to top button */
+    #backToTop {
+      position: fixed;
+      bottom: 20px;
+      right: 25px;
+      background-color: #ff6347;
+      color: white;
+      border: none;
+      padding: 10px 14px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    #backToTop:hover {
+      background-color: #ff4500;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Foodie 🍕</h1>
+  <p style="text-align:center;">Scroll down to see the full footer</p>
+
+  <div style="min-height:80vh;"></div>
+
+  <!-- ====== Footer Section ====== -->
+  <footer>
+    <div class="footer-container">
+      <!-- About -->
+      <div class="footer-box">
+        <h3>Foodie 🍔</h3>
+        <p>
+          Order your favorite meals online and get them delivered hot & fresh at
+          your doorstep. Fast delivery, great taste, and best offers!
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-box">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="file:///C:/Users/BcAp/home.html">🏠 Home</a></li>
+          <li><a href="file:///C:/Users/BcAp/food-ordering-login/menu.html">📋 Menu</a></li>
+          <li><a href="#">🛒 Order Now</a></li>
+          <li><a href="#">🎁 Offers</a></li>
+          <li><a href="#">👤 My Account</a></li>
+          <li><a href="#">❓ FAQ</a></li>
+          <li><a href="file:///C:/Users/BcAp/contact.html">📞 Contact</a></li>
+          <li><a href="#">⚖️ Privacy Policy</a></li>
+          <li><a href="#">📃 Terms & Conditions</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-box">
+        <h4>Contact Us</h4>
+        <p>📞 +91 98765 43210</p>
+        <p>📧 support@foodiestudentism.com</p>
+        <p>📍 Patna, Bihar, India</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="footer-box">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111393.png" alt="Facebook" /></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" /></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" /></a>
+          <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png" alt="YouTube" /></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <p>© 2025 Foodie | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="backToTop">↑</button>
+
+  <script>
+    // ===== Back to top button script =====
+    const backToTop = document.getElementById("backToTop");
+
+    window.onscroll = function () {
+      if (
+        document.body.scrollTop > 200 ||
+        document.documentElement.scrollTop > 200
+      ) {
+        backToTop.style.display = "block";
+      } else {
+        backToTop.style.display = "none";
+      }
+    };
+
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+</body>
+</html>
